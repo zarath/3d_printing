@@ -1,6 +1,6 @@
 $fn= 120;
 dia = 10.2;
-render = 3;
+render = 4;
 
 module hub(dia) {
   difference() {
@@ -44,5 +44,5 @@ module snap() {
   }
 }
 
-if (render == 1 || render >= 3) hub(dia);
-// if (render == 2 || render >= 3) color("red") snap();
+if (render == 1 || render == 3) hub(dia);
+if (render == 4) hub(dia);
